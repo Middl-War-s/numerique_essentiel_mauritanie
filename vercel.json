@@ -1,6 +1,14 @@
+
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "npm run build",
-  "outputDirectory": "dist"
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "discover",
+  "rewrites": [
+    {
+      "source": "/:destination(richat|nouakchott|oualata|ben-amira|ouadane|chinguetti|fin)",
+      "destination": "/index.html"
+    }
+  ]
 }
